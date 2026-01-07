@@ -5,4 +5,5 @@ def fibonacci(n):
         a, b = b, a + b
 
 n = int(input("Enter number of terms: "))
-fibonacci(n)
+fibonacci(n)https://github.com/debanjaliroy26/hex_softwares_project_1/tree/main
+
